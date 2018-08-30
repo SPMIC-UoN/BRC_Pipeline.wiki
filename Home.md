@@ -1,3 +1,9 @@
 Welcome to the BRC_pipeline wiki!
 
-# Release notes
+* Prerequisities
+* Running the BRC Pipelines for different modalities
+* * Structural preprocessing
+* * Diffusion preprocessing
+* * Functional preprocessing
+
+## Release notes

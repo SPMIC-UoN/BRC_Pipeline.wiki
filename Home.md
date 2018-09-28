@@ -43,28 +43,36 @@ The BRC Pipelines have the following software requirements:
 
 1. Install the listed [prerequisites](#prerequisities) first.
 
-2. Download the necessary compressed tar file (.tar.gz).
+2. Create a directory in which you want the BRC Pipeline to be installed and then go to that folder, e.g.
 
-3. Move the compressed tar file that you download to the directory in which you want
-   the HCP Pipelines to be installed, e.g.
+        $ mkdir ~/Scripts
+        $ cd ~/Scripts
 
-        $ mv Pipelines-3.4.0.tar.gz ~/projects
+3. Download the BRC Pipeline project files using the following command:
 
-4. Extract the files from the compressed tar file, e.g.
+        $ git clone https://github.com/SPMIC-UoN/BRC_Pipeline
 
-        $ cd ~/projects
-        $ tar xvf Pipelines-3.4.0.tar.gz
+4. This will create a directory containing the HCP Pipelines, e.g.
 
-5. This will create a directory containing the HCP Pipelines, e.g.
-
-        $ cd ~/projects/Pipelines-3.4.0
+        $ cd ~/BRC_Pipeline
         $ ls -F
-        DiffusionPreprocessing/  fMRIVolume/      PostFreeSurfer/  TaskfMRIAnalysis/
-        Examples/                FreeSurfer/      PreFreeSurfer/   tfMRI/
-        FAQ.md                   global/          product.txt      VersionHistory.md*
-        fMRISurface/             LICENSE.md*      README.md        version.txt
-        $
+        BRC_diffusion_pipeline/   BRC_structural_pipeline/   BRC_functional_pipeline/   README.md   SetUpBRCPipeline.sh
 
+5. All of the environment variables used in the BRC Pipeline are set in the `SetUpBRCPipeline.sh` script. 
+   The `SetUpBRCPipeline.sh` script assumes that you have:
+
+   * properly installed FSL
+   * set the FSLDIR environment variable
+   * sourced the FSL configuration script
+   * properly installed FreeSurfer
+   * set the FREESURFER_HOME environment variable
+   * sourced the FreeSurfer setup script
+
+6. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (eg `~/.bash_profile`), you need to edit (or create) this file to add the following line:
+
+        $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh
+
+   changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed FSL to.
 
 -----
 

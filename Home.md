@@ -83,11 +83,11 @@ The BRC Pipelines have the following software requirements:
         $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                       #TO BE MODIFIED BY USER
         $ export BRCDIR="/Path/to/BRC Pipeline (e.g., ${HOME}/Scripts/BRC_Pipeline)"   #TO BE MODIFIED BY USER
 
-7. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (eg `~/.bash_profile`), you need to edit (or create) this file to add the following line:
+7. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (e.g., `~/.bash_profile`), you need to edit (or create) this file to add the following line:
 
         $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh
 
-   changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed FSL to.
+   changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed BRC Pipeline.
 
 -----
 

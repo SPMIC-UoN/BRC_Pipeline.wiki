@@ -68,6 +68,14 @@ The BRC Pipelines have the following software requirements:
    * set the FREESURFER_HOME environment variable
    * sourced the FreeSurfer setup script
 
+Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', and 'BRC Pipeline'. These environment variables are as follows:
+
+        $ export FSLDIR="/Path/to/fsl"                              #TO BE MODIFIED BY USER
+        $ export FREESURFER_HOME="/Path/to/freesurfer"              #TO BE MODIFIED BY USER
+        $ export MATLABpath="/Path/to/Matlab"                       #TO BE MODIFIED BY USER
+        $ export SPMpath="/Path/to/SPM"                             #TO BE MODIFIED BY USER
+        $ export BRCDIR="/Path/to/BRC Pipeline"                     #TO BE MODIFIED BY USER
+
 6. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (eg `~/.bash_profile`), you need to edit (or create) this file to add the following line:
 
         $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh

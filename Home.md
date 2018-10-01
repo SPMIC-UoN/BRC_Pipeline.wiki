@@ -58,7 +58,11 @@ The BRC Pipelines have the following software requirements:
         $ ls -F
         BRC_diffusion_pipeline/   BRC_structural_pipeline/   BRC_functional_pipeline/   README.md   SetUpBRCPipeline.sh
 
-5. All of the environment variables used in the BRC Pipeline are set in the `SetUpBRCPipeline.sh` script. 
+5. In order to make the scripts executable, the following command must be called in the `~/BRC_Pipeline` directory:
+
+        $ find . -name "*.sh" -exec chmod +x {} \;
+
+6. All of the environment variables used in the BRC Pipeline are set in the `SetUpBRCPipeline.sh` script. 
    The `SetUpBRCPipeline.sh` script assumes that you have:
 
    * properly installed FSL
@@ -68,7 +72,10 @@ The BRC Pipelines have the following software requirements:
    * set the FREESURFER_HOME environment variable
    * sourced the FreeSurfer setup script
 
-Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', and 'BRC Pipeline'. These environment variables are as follows:
+   Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC 
+   Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have 
+   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', and 'BRC Pipeline'. These environment variables are as 
+   follows:
 
         $ export FSLDIR="/Path/to/fsl"                              #TO BE MODIFIED BY USER
         $ export FREESURFER_HOME="/Path/to/freesurfer"              #TO BE MODIFIED BY USER
@@ -76,7 +83,7 @@ Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environmen
         $ export SPMpath="/Path/to/SPM"                             #TO BE MODIFIED BY USER
         $ export BRCDIR="/Path/to/BRC Pipeline"                     #TO BE MODIFIED BY USER
 
-6. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (eg `~/.bash_profile`), you need to edit (or create) this file to add the following line:
+7. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (eg `~/.bash_profile`), you need to edit (or create) this file to add the following line:
 
         $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh
 

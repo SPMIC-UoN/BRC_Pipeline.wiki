@@ -214,7 +214,6 @@ The usage of dMRI_preproc.sh is as follows:
         --mctype <Type>                 Type of motion correction. Values: MCFLIRT: between volumes (default), and EDDY: within/between volumes
         --dcmethod <method>             Susceptibility distortion correction method (required for accurate processing)
                                         Values: TOPUP, SiemensFieldMap (same as FIELDMAP), GeneralElectricFieldMap, and NONE (default)
-        --tr <value>                    Repetition Time in sec
         
 * Optional arguments (You may optionally specify one or more of):
 
@@ -246,6 +245,7 @@ The usage of dMRI_preproc.sh is as follows:
                                              2: If slices were acquired with forward order (0, 1, 2, ...), and
                                              3: If slices were acquired with backward order (n, n-1, n-2, ...)
         --fwhm <value>                  Spatial size (sigma, i.e., half-width) of smoothing, in mm. Set to 0 (default) for no spatial smoothing
+                                        Non-zero value of this option, automatically enables ICA-AROMA for Artifact/Physiological Noise Removal
         --fmrires <value>               Target final resolution of fMRI data in mm (default is 2 mm)
         --printcom                      use 'echo' for just printing everything and not running the commands (default is to run)
         -h | --help                     help

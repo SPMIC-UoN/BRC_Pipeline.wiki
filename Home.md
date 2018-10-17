@@ -244,9 +244,21 @@ The usage of dMRI_preproc.sh is as follows:
         --intensitynorm                 If one wants to do intensity normalization
         --stcmethod <method>            Slice timing correction method
                                              0: NONE (default value),
-                                             1: If the slices were acquired with interleaved order (0, 2, 4 ... 1, 3, 5 ...),
-                                             2: If slices were acquired with forward order (0, 1, 2, ...), and
-                                             3: If slices were acquired with backward order (n, n-1, n-2, ...)
+                                             1: (SPM) If the slices were acquired with interleaved order (0, 2, 4 ... 1, 3, 5 ...),
+                                             2: (SPM) If slices were acquired with forward order (0, 1, 2, ...),
+                                             3: (SPM) If slices were acquired with backward order (n, n-1, n-2, ...),
+                                             4: (FSL) If slices were acquired from the bottom of the brain,
+                                             5: (FSL) If slices were acquired from the top of the brain to the bottom,
+                                             6: (FSL) If the slices were acquired with interleaved order (0, 2, 4 ... 1, 3, 5 ...),
+                                             7: (FSL) If slices were not acquired in regular order you will need to use a slice order file or a slice timings file.
+                                                     If a slice order file is to be used, create a text file with a single number on each line, 
+                                                     where the first line states which slice was acquired first, the second line states which slice was acquired second, etc.
+                                                     The first slice is numbered 1 not 0.
+                                                     The file path should be specified using --slstiming
+                                             8: (FSL) If a slice timings file is to be used, put one value (ie for each slice) on each line of a text file.
+                                                     The units are in TRs, with 0.5 corresponding to no shift. Therefore a sensible range of values will be between 0 and 1.
+                                                     The file path should be specified using --slstiming
+        --slstiming <file path>         file path of a single-column custom interleave order/timing file
         --fwhm <value>                  Spatial size (sigma, i.e., half-width) of smoothing, in mm. Set to 0 (default) for no spatial smoothing
                                         Non-zero value of this option automatically enables ICA-AROMA for Artifact/Physiological Noise Removal
         --fmrires <value>               Target final resolution of fMRI data in mm (default is 2 mm)

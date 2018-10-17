@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.1.1 Release Notes, Installation, and Usage
+# v1.1.2 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -166,13 +166,16 @@ The usage of dMRI_preproc.sh is as follows:
                                         Set to NONE if not available (default)
         --qc                            turn on steps that do quality control of dMRI data
         --reg                           turn on steps that do registration to standard (FLIRT and FNIRT)
+        --slice2vol                     If one wants to do slice-to-volome motion correction
+        --slspec <json path>            Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
+                                        slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
         -e | --echo_s <value>           EchoSpacing should be in msecs
         -p | --pe_dir <1..2>            PhaseEncodingDir
                                         1 for LR/RL,
                                         2 for AP/PA
         -c | --cm_flag <0..2>           CombineMatchedFlag
-                                        2 for including in the ouput all volumes uncombined,
-                                        1 for including in the ouput and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
+                                        2 for including in the output all volumes uncombined,
+                                        1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
                                         0 for including (uncombined) single volumes as well
         -g | --p_im                     ParallelImaging_Factor, In-plane parallel imaging factor
                                         1 for No_Parallel_Imaging
@@ -218,8 +221,8 @@ The usage of dMRI_preproc.sh is as follows:
 * Optional arguments (You may optionally specify one or more of):
 
         --fmriscout <Image path>        A single band reference image (SBRef) is recommended if available. Set to NONE if not available (default)
-                                        Set to NONE if you want to use the first volume of the timeseries for motion correction
-        --slice2vol                     If one wants to do slice-to-volome motion correction
+                                        Set to NONE if you want to use the first volume of the time series for motion correction
+        --slice2vol                     If one wants to do slice-to-volume motion correction
         --slspec <json path>            Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                         slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
         --fmapmag <data path>           Expects 4D Magnitude volume with two 3D volumes (differing echo times). Set to NONE (default) if using TOPUP
@@ -245,7 +248,7 @@ The usage of dMRI_preproc.sh is as follows:
                                              2: If slices were acquired with forward order (0, 1, 2, ...), and
                                              3: If slices were acquired with backward order (n, n-1, n-2, ...)
         --fwhm <value>                  Spatial size (sigma, i.e., half-width) of smoothing, in mm. Set to 0 (default) for no spatial smoothing
-                                        Non-zero value of this option, automatically enables ICA-AROMA for Artifact/Physiological Noise Removal
+                                        Non-zero value of this option automatically enables ICA-AROMA for Artifact/Physiological Noise Removal
         --fmrires <value>               Target final resolution of fMRI data in mm (default is 2 mm)
         --printcom                      use 'echo' for just printing everything and not running the commands (default is to run)
         -h | --help                     help

@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.1.4 Release Notes, Installation, and Usage
+# v1.1.5 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -126,7 +126,7 @@ The usage of struc_preproc.sh is as follows:
 
         -t2 <T2W Input image>            optional, filename of Input T2W image (for processing of T2 data)
         --freesurfer                     turn on Freesurfer processing pipeline
-        --subseg                         a flag to do subcortical segmentation by FAST
+        --subseg                         a flag to do subcortical segmentation by FIRST
         --qc                             a flag to do quality control of T1 data
         --strongbias                     (fsl_anat arg) used for images with very strong bias fields
         --noreg                          (fsl_anat arg) turn off steps that do registration to standard (FLIRT and FNIRT)

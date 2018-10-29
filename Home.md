@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.1.6 Release Notes, Installation, and Usage
+# v1.1.7 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -118,13 +118,13 @@ The usage of struc_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        -i | --input <T1W Input image>   filename of Input image (for one image only)
-        --path                           output path
+        -i | --input <T1W image>         Full path of the input image (for one image only)
+        --path <full path>               output path
         -s | --subject <Subject name>    output directory is a subject name folder in output path directory
 
 * Optional arguments (You may optionally specify one or more of):
 
-        -t2 <T2W Input image>            optional, filename of Input T2W image (for processing of T2 data)
+        -t2 <T2W image>                  full path of the input T2W image (for processing of T2 data)
         --freesurfer                     turn on Freesurfer processing pipeline
         --subseg                         a flag to do subcortical segmentation by FIRST
         --qc                             a flag to do quality control of T1 data

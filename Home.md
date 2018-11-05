@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.1.8 Release Notes, Installation, and Usage
+# v1.1.9 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -34,6 +34,8 @@ The BRC Pipelines have the following software requirements:
 4. Matlab
 
 5. SPM version 12
+
+6. Cuda
 
 -----
 

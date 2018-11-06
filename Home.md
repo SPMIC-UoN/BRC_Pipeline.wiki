@@ -76,15 +76,15 @@ The BRC Pipelines have the following software requirements:
 
    Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC 
    Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have 
-   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', and 'BRC Pipeline'. These environment variables are as 
+   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', and 'BRC Pipeline', respectively. These environment variables are as 
    follows:
 
-     $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER
-     $ export FREESURFER_HOME="/Path/to/freesurfer (e.g., /usr/local/freesurfer)"      #TO BE MODIFIED BY USER
-     $ export MATLABpath="/Path/to/Matlab (e.g., /usr/local/matlab/R2017a/bin)"        #TO BE MODIFIED BY USER
-     $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
-     $ export LD_LIBRARY_PATH$LD_LIBRARY_PATH:"/Path/to/Cuda (e.g., /usr/local/cuda/lib64)"  #TO BE MODIFIED BY USER
-     $ export BRCDIR="/Path/to/BRC Pipeline (e.g., ${HOME}/Scripts/BRC_Pipeline)"      #TO BE MODIFIED BY USER
+        $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER
+        $ export FREESURFER_HOME="/Path/to/freesurfer (e.g., /usr/local/freesurfer)"      #TO BE MODIFIED BY USER
+        $ export MATLABpath="/Path/to/Matlab (e.g., /usr/local/matlab/R2017a/bin)"        #TO BE MODIFIED BY USER
+        $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
+        $ export LD_LIBRARY_PATH$LD_LIBRARY_PATH:"/Path/to/Cuda (e.g., /usr/local/cuda/lib64)"  #TO BE MODIFIED BY USER
+        $ export BRCDIR="/Path/to/BRC Pipeline (e.g., ${HOME}/Scripts/BRC_Pipeline)"      #TO BE MODIFIED BY USER
 
 7. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (e.g., `~/.bash_profile`), you need to edit (or create) this file to add the following line:
 

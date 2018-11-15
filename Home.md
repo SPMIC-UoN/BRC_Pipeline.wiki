@@ -162,6 +162,10 @@ The usage of dMRI_preproc.sh is as follows:
                                         if for a LR/RL (AP/PA) pair one of the two files are missing set the entry to EMPTY)
         --path <output directory>       output durectory. Please provide absolute path
         -s | --subject <Subject name>   output directory is a subject name folder in output path directory
+        -e | --echo_s <value>           EchoSpacing should be in msecs
+        -p | --pe_dir <1..2>            PhaseEncodingDir
+                                        1 for LR/RL,
+                                        2 for AP/PA
 
 * Optional arguments (You may optionally specify one or more of):
 
@@ -172,10 +176,6 @@ The usage of dMRI_preproc.sh is as follows:
         --slice2vol                     If one wants to do slice-to-volome motion correction
         --slspec <json path>            Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                         slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
-        -e | --echo_s <value>           EchoSpacing should be in msecs
-        -p | --pe_dir <1..2>            PhaseEncodingDir
-                                        1 for LR/RL,
-                                        2 for AP/PA
         -c | --cm_flag <0..2>           CombineMatchedFlag
                                         2 for including in the output all volumes uncombined,
                                         1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,

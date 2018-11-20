@@ -62,7 +62,7 @@ The BRC Pipelines have the following software requirements:
 
 5. In order to make the scripts executable, the following command must be called in the `~/BRC_Pipeline` directory:
 
-        $ find . -name "*.sh" -exec chmod +x {} \;
+        $ find . -name "*.sh" -exec chmod 755 {} \;
 
 6. All of the environment variables used in the BRC Pipeline are set in the `SetUpBRCPipeline.sh` script. 
    The `SetUpBRCPipeline.sh` script assumes that you have:

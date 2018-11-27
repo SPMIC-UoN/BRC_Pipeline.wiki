@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.2.1 Release Notes, Installation, and Usage
+# v1.2.2 Release Notes, Installation, and Usage
 
 ## Table of Contents
 

@@ -158,31 +158,31 @@ The usage of dMRI_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        -i1| --in_1 <input image>	dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
-                                        if for a LR/RL (AP/PA) pair one of the two files are missing set the entry to EMPTY)
-        --path <output directory>       output durectory. Please provide absolute path
-        --subject <Subject name>        output directory is a subject name folder in output path directory
-        -e | --echo_s <value>           EchoSpacing should be in msecs
-        -p | --pe_dir <1..2>            PhaseEncodingDir
-                                            1 for LR/RL,
-                                            2 for AP/PA
+        -i1| --in_1 <input image>     dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
+                                      if for a LR/RL (AP/PA) pair one of the two files are missing set the entry to EMPTY)
+        --path <output directory>     output durectory. Please provide absolute path
+        --subject <Subject name>      output directory is a subject name folder in output path directory
+        -e | --echo_s <value>         EchoSpacing should be in msecs
+        -p | --pe_dir <1..2>          PhaseEncodingDir
+                                          1 for LR/RL,
+                                          2 for AP/PA
 
 * Optional arguments (You may optionally specify one or more of):
 
-        -i2| --in_2 <input image>       dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
-                                        Set to NONE if not available (default)
-        --qc                            turn on steps that do quality control of dMRI data
-        --reg                           turn on steps that do registration to standard (FLIRT and FNIRT)
-        --slice2vol                     If one wants to do slice-to-volome motion correction
-        --slspec <json path>            Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
-                                        slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
-        -c | --cm_flag <0..2>           CombineMatchedFlag
-                                        2 for including in the output all volumes uncombined,
-                                        1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
-                                        0 for including (uncombined) single volumes as well
-        -g | --p_im                     ParallelImaging_Factor, In-plane parallel imaging factor
-                                        1 for No_Parallel_Imaging
-        -h | --help                     help
+        -i2| --in_2 <input image>     dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
+                                      Set to NONE if not available (default)
+        --qc                          turn on steps that do quality control of dMRI data
+        --reg                         turn on steps that do registration to standard (FLIRT and FNIRT)
+        --slice2vol                   If one wants to do slice-to-volome motion correction
+        --slspec <json path>          Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
+                                      slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
+        -c | --cm_flag <0..2>         CombineMatchedFlag
+                                           2 for including in the output all volumes uncombined,
+                                           1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
+                                           0 for including (uncombined) single volumes as well
+        -g | --p_im                   ParallelImaging_Factor, In-plane parallel imaging factor
+                                           1 for No_Parallel_Imaging
+        -h | --help                   help
 
 
 

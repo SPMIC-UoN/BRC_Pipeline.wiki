@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.2.2 Release Notes, Installation, and Usage
+# v1.2.3 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -217,7 +217,10 @@ The usage of dMRI_preproc.sh is as follows:
         --path <Path>                   output path
         --subject <Subject name>        output directory is a subject name folder in input image directory
         --fmripath <Path>               full path of the filename of fMRI image
-        --mctype <Type>                 Type of motion correction. Values: MCFLIRT: between volumes (default), and EDDY: within/between volumes
+        --mctype <Type>                 Motion correction method. MCFLIRT: between volumes (default), and EDDY: within/between volumes
+                                             MCFLIRT6: between volumes with 6 degrees of freedom (default),
+                                             MCFLIRT12: between volumes with 12 degrees of freedom,
+                                             EDDY: within/between volumes
         -dcmethod <method>              Susceptibility distortion correction method (required for accurate processing)
                                         Values: TOPUP, SiemensFieldMap (same as FIELDMAP), GeneralElectricFieldMap, and NONE (default)
         

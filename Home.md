@@ -125,22 +125,22 @@ The usage of struc_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        --input <T1W image>          Full path of the input image (for one image only)
-        --path <full path>           Output path
-        --subject <Subject name>     Output directory is a subject name folder in output path directory
+        --input <path>               Full path of the input T1w image (for one image only)
+        --path <path>                Output path
+        --subject <subject name>     Output directory is a subject name folder in output path directory
 
 * Optional arguments (You may optionally specify one or more of):
 
-        -t2 <T2W image>              Full path of the input T2W image (for processing of T2 data)
+        --t2 <path>                  Full path of the input T2W image (for processing of T2 data)
         --freesurfer                 Turn on Freesurfer processing pipeline
         --subseg                     Turn on subcortical segmentation by FIRST
         --qc                         Turn on quality control of T1 data
         --strongbias                 Turn on for images with very strong bias fields
         --noreg                      Turn off steps that do registration to standard (FLIRT and FNIRT)
         --noseg                      Turn off the step that does tissue-type segmentation (FAST)
-        -ft | --FAST_t <type>        Specify the type of image (choose one of T1 T2 PD - default is T1)
         --nocrop                     Turn off the step that does automated cropping
-        -h | --help                  help
+        --nodefacing                 Turn off the step that does automated brain defacing
+        --help                       help
 
 
 <a id="diffusion-preprocessing">
@@ -162,31 +162,31 @@ The usage of dMRI_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        -i1| --in_1 <input image>     dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
+        --input <path> .              dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
                                       if for a LR/RL (AP/PA) pair one of the two files are missing set the entry to EMPTY)
-        --path <output directory>     output durectory. Please provide absolute path
-        --subject <Subject name>      output directory is a subject name folder in output path directory
-        -e | --echo_s <value>         EchoSpacing should be in msecs
-        -p | --pe_dir <1..2>          PhaseEncodingDir
+        --path <path>                 output durectory. Please provide absolute path
+        --subject <subject name>      output directory is a subject name folder in output path directory
+        --echospacing <value>         EchoSpacing should be in Sec
+        --pe_dir <value>              Phase Encoding Direction
                                           1 for LR/RL,
                                           2 for AP/PA
 
 * Optional arguments (You may optionally specify one or more of):
 
-        -i2| --in_2 <input image>     dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
+        --input_2 <path> .            dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
                                       Set to NONE if not available (default)
         --qc                          turn on steps that do quality control of dMRI data
         --reg                         turn on steps that do registration to standard (FLIRT and FNIRT)
         --slice2vol                   If one wants to do slice-to-volome motion correction
-        --slspec <json path>          Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
+        --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
-        -c | --cm_flag <0..2>         CombineMatchedFlag
+        --cm_flag <value>             CombineMatchedFlag
                                            2 for including in the output all volumes uncombined,
                                            1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
                                            0 for including (uncombined) single volumes as well
-        -g | --p_im                   ParallelImaging_Factor, In-plane parallel imaging factor
+        --p_im <value>                ParallelImaging_Factor, In-plane parallel imaging factor
                                            1 for No_Parallel_Imaging
-        -h | --help                   help
+        --help                        help
 
 
 
@@ -218,38 +218,38 @@ The usage of dMRI_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        --path <Path>                   output path
-        --subject <Subject name>        output directory is a subject name folder in input image directory
-        --fmripath <Path>               full path of the filename of fMRI image
+        --input <path>                  full path of the filename of fMRI image
+        --path <path>                   output directory
+        --subject <subject name>        output directory is a subject name folder in input image directory
+        
+* Optional arguments (You may optionally specify one or more of):
+
         --mctype <Type>                 Motion correction method. MCFLIRT: between volumes (default), and EDDY: within/between volumes
                                              MCFLIRT6: between volumes with 6 degrees of freedom (default),
                                              MCFLIRT12: between volumes with 12 degrees of freedom,
                                              EDDY: within/between volumes
-        -dcmethod <method>              Susceptibility distortion correction method (required for accurate processing)
+        --dcmethod <method>             Susceptibility distortion correction method (required for accurate processing)
                                         Values: TOPUP, SiemensFieldMap (same as FIELDMAP), GeneralElectricFieldMap, and NONE (default)
-        
-* Optional arguments (You may optionally specify one or more of):
-
-        --fmriscout <Image path>        A single band reference image (SBRef) is recommended if available. Set to NONE if not available (default)
+        --fmriscout <path>              A single band reference image (SBRef) is recommended if available. Set to NONE if not available (default)
                                         Set to NONE if you want to use the first volume of the timeseries for motion correction
         --slice2vol                     If one wants to do slice-to-volome motion correction
-        --slspec <json path>            Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
+        --slspec <path>                 Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                         slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
-        --fmapmag <data path>           Expects 4D Magnitude volume with two 3D volumes (differing echo times). Set to NONE (default) if using TOPUP
-        --fmapphase <data path>         Expects a 3D Phase difference volume (Siemens style). Set to NONE (default) if using TOPUP
+        --fmapmag <path>                Expects 4D Magnitude volume with two 3D volumes (differing echo times). Set to NONE (default) if using TOPUP
+        --fmapphase <path>              Expects a 3D Phase difference volume (Siemens style). Set to NONE (default) if using TOPUP
         --fmapgeneralelectric           Path to General Electric style B0 fieldmap with two volumes
                                              1. field map in degrees
                                              2. magnitude
                                         Set to 'NONE' (default) if not using 'GeneralElectricFieldMap' as the value for the DistortionCorrection variable
         --echodiff <value>              Set to NONE if using TOPUP
-        --SEPhaseNeg <Image path>       For the SE field map volume with a 'negative' phase encoding direction (the same direction of fMRI data)
+        --SEPhaseNeg <path>             For the SE field map volume with a 'negative' phase encoding direction (the same direction of fMRI data)
                                         Set to NONE if using regular FIELDMAP
-        --SEPhasePos <Image path>       For the SE field map volume with a 'positive' phase encoding direction (the opposite direction of fMRI data)
+        --SEPhasePos <path>             For the SE field map volume with a 'positive' phase encoding direction (the opposite direction of fMRI data)
                                         Set to NONE if using regular FIELDMAP
         --echospacing <value>           Effective Echo Spacing of spin echo field map acquisitions (in sec)
                                              NOTE: The pipeline expects you to have used the same phase encoding axis and echo spacing in the fMRI data
                                              as in the SE field map acquisitions. Otherwise, you need to specify the fMRI Echo spacing using --echospacing_fMRI
-        --unwarpdir <direction>         Based on Phase Encoding Direction: PA: 'y', AP: 'y-', RL: 'x', and LR: 'x-'
+        --unwarpdir <direction>         Based on Phase Encoding Direction: PA: 'y', AP: 'y-', RL: 'x', and LR: 'x-
         --biascorrection <method>       Receive coil bias field correction method
                                              Values: NONE (default), or SEBASED (Spin-Echo Based)
                                              SEBASED calculates bias field from spin echo images (which requires TOPUP distortion correction)
@@ -270,14 +270,14 @@ The usage of dMRI_preproc.sh is as follows:
                                              8: (FSL) If a slice timings file is to be used, put one value (ie for each slice) on each line of a text file.
                                                      The units are in TRs, with 0.5 corresponding to no shift. Therefore a sensible range of values will be between 0 and 1.
                                                      The file path should be specified using --slstiming
-        --slstiming <file path>         file path of a single-column custom interleave order/timing file
+        --slstiming <path>              file path of a single-column custom interleave order/timing file
         --fwhm <value>                  Spatial size (sigma, i.e., half-width) of smoothing, in mm. Set to 0 (default) for no spatial smooting
-                                        Non-zero value of this option, automatically enables ICA-AROMA for Artifact/Physiological Noise Removal
+        --noaroma                       disable ICA-AROMA for Artifact/Physiological Noise Removal
+        --fmrires <value>               Target final resolution of fMRI data in mm (default is 2 mm)
         --tempfilter <value>            Non-zero value of this option means that one wants to do temporal filtering with High pass filter curoff <value> in Sec
                                              default value is 0, means No Temporal Filtering
         --echospacing_fMRI <value>      Echo Spacing of fMRI image (in sec)
-        --fmrires <value>               Target final resolution of fMRI data in mm (default is 2 mm)
         --printcom                      use 'echo' for just printing everything and not running the commands (default is to run)
-        -h | --help                     help
+        --help                          help
 
 

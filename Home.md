@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.3.0 Release Notes, Installation, and Usage
+# v1.3.1 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -316,10 +316,8 @@ The usage of `fmri_group_analysis.sh` is as follows:
                                               This atlas is in the functional native space.
                                           FS_DA: This atlas is known as the 'Destrieux' cortical atlas in FreeSurfer.
                                               This atlas is in the functional native space.
-                                          AAL_116: This atlas is known as AAL 'Automated Anatomical Labeling' atlas
+                                          AAL: This atlas is known as AAL 'Automated Anatomical Labeling' atlas
                                               This atlas is in the standard MNI152 space and contains 116 ROIs.
-                                          AAL_90: This atlas is known as AAL 'Automated Anatomical Labeling' atlas
-                                              This atlas is in the standard MNI152 space and contains 90 ROIs.
                                           SHEN: a functional atlas that covering both cortical and sub-cortical brain regions
                                               This atlas is in the standard MNI152 space and contains 268 ROIs.
                                           MELODIC: Multivariate Exploratory Linear Optimised Decomposition into Independent Components

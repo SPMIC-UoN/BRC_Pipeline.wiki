@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.3.1 Release Notes, Installation, and Usage
+# v1.3.2 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -278,6 +278,7 @@ The usage of dMRI_preproc.sh is as follows:
         --tempfilter <value>            Non-zero value of this option means that one wants to do temporal filtering with High pass filter curoff <value> in Sec
                                              default value is 0, means No Temporal Filtering
         --echospacing_fMRI <value>      Echo Spacing of fMRI image (in sec)
+        --name <folder name>            Output folder name of the functional analysis pipeline. Default: rfMRI
         --printcom                      use 'echo' for just printing everything and not running the commands (default is to run)
         --help                          help
 

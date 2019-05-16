@@ -30,7 +30,7 @@ The BRC Pipelines have the following software requirements:
 
 2. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
 
-3. FreeSurfer version 6.0.0
+3. FreeSurfer version 6.0.0 (https://surfer.nmr.mgh.harvard.edu/)
 
 4. Matlab (we used 2017a but it should all work with previous versions)
  - For MATLAB, you will need the official MATLAB toolboxes:
@@ -38,7 +38,7 @@ The BRC Pipelines have the following software requirements:
    * Bioinformatics
    * Signal Processing
 
-5. SPM version 12
+5. SPM version 12 (https://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
 
 6. Cuda
 

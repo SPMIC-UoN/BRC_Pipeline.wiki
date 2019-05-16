@@ -28,11 +28,11 @@ The BRC Pipelines have the following software requirements:
 
 1. A 64-bit Linux Operating System
 
-2. The FSL version 5.0.11 installed and configuration file properly sourced.
+2. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
 
 3. FreeSurfer version 6.0.0
 
-4. Matlab
+4. Matlab (we used 2017a but it should all work with previous versions)
  - For MATLAB, you will need the official MATLAB toolboxes:
    * Statistics
    * Bioinformatics
@@ -41,6 +41,8 @@ The BRC Pipelines have the following software requirements:
 5. SPM version 12
 
 6. Cuda
+
+7. DVARS (https://github.com/asoroosh/DVARS)
 
 -----
 
@@ -73,15 +75,15 @@ The BRC Pipelines have the following software requirements:
    The `SetUpBRCPipeline.sh` script assumes that you have:
 
    * properly installed FSL
-   * set the FSLDIR environment variable (you can modify `SetUpBRCPipeline.sh`to correctly set up the FSLDIR)
+   * set the FSLDIR environment variable (you can modify `SetUpBRCPipeline.sh` to correctly set up the FSLDIR)
    * sourced the FSL configuration script
    * properly installed FreeSurfer
-   * set the FREESURFER_HOME environment variable (you can modify `SetUpBRCPipeline.sh`to correctly set up the FREESURFER_HOME)
+   * set the FREESURFER_HOME environment variable (you can modify `SetUpBRCPipeline.sh` to correctly set up the FREESURFER_HOME)
    * sourced the FreeSurfer setup script
 
    Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC 
    Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have 
-   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', and 'BRC Pipeline', respectively. These environment variables are as 
+   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', 'DVARS', and 'BRC Pipeline', respectively. These environment variables are as 
    follows:
 
         $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER

@@ -89,12 +89,12 @@ The BRC Pipelines have the following software requirements:
    installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', 'DVARS', and 'BRC Pipeline', respectively. These 
    environment variables are as follows:
 
-* If you are running the pipeline on HPC:
+   If you are running the pipeline on HPC:
 
         $ export CLUSTER_MODE="YES"                                                       #TO BE MODIFIED BY USER, "YES"/"NO"
 
 
-   * If you are running the pipeline on servers or PCs:
+   If you are running the pipeline on servers or PCs:
 
         $ export CLUSTER_MODE="NO"                                                        #TO BE MODIFIED BY USER, "YES"/"NO"
         $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER
@@ -102,7 +102,7 @@ The BRC Pipelines have the following software requirements:
         $ export MATLABpath="/Path/to/Matlab (e.g., /usr/local/matlab/R2017a/bin)"        #TO BE MODIFIED BY USER
         $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/Path/to/Cuda (e.g., /usr/local/cuda/lib64)"  #TO BE MODIFIED BY USER
 
-   * In addition, you need to specify the path of the following items:
+   In addition, you need to specify the path of the following items:
 
         $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
         $ export DVARSpath="/Path/to/DVARS (e.g., /usr/local/DVARS)"                      #TO BE MODIFIED BY USER

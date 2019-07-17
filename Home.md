@@ -89,9 +89,10 @@ The BRC Pipelines have the following software requirements:
    installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', 'DVARS', and 'BRC Pipeline', respectively. These 
    environment variables are as follows:
 
-   * If you are running the pipeline on HPC:
+* If you are running the pipeline on HPC:
 
         $ export CLUSTER_MODE="YES"                                                       #TO BE MODIFIED BY USER, "YES"/"NO"
+
 
    * If you are running the pipeline on servers or PCs:
 

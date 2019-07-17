@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.3.3 Release Notes, Installation, and Usage
+# v1.3.5 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -81,16 +81,26 @@ The BRC Pipelines have the following software requirements:
    * set the FREESURFER_HOME environment variable (you can modify `SetUpBRCPipeline.sh` to correctly set up the FREESURFER_HOME)
    * sourced the FreeSurfer setup script
 
+   If you want to run the BRC Pipeline via a high-performance cluster (HPC), then you need to set `CLUSTER_MODE` 
+   variable in the `SetUpBRCPipeline.sh` script. Then, most of the software like FSL and FreeSurfer will be 
+   configured, automatically.
    Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC 
    Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have 
-   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', 'DVARS', and 'BRC Pipeline', respectively. These environment variables are as 
-   follows:
+   installed the 'FSL', 'Freesurfer', 'MATLAB', 'SPM', 'Cuda', 'DVARS', and 'BRC Pipeline', respectively. These 
+   environment variables are as follows:
 
+   * If you are running the pipeline on HPC:
+        $ export CLUSTER_MODE="YES"                                                       #TO BE MODIFIED BY USER, "YES"/"NO"
+
+   * If you are running the pipeline on servers or PCs:
+        $ export CLUSTER_MODE="NO"                                                        #TO BE MODIFIED BY USER, "YES"/"NO"
         $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER
         $ export FREESURFER_HOME="/Path/to/freesurfer (e.g., /usr/local/freesurfer)"      #TO BE MODIFIED BY USER
         $ export MATLABpath="/Path/to/Matlab (e.g., /usr/local/matlab/R2017a/bin)"        #TO BE MODIFIED BY USER
-        $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
         $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/Path/to/Cuda (e.g., /usr/local/cuda/lib64)"  #TO BE MODIFIED BY USER
+
+   * Inaddition, you need to specify the path of the following items:
+        $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
         $ export DVARSpath="/Path/to/DVARS (e.g., /usr/local/DVARS)"                      #TO BE MODIFIED BY USER
         $ export BRCDIR="/Path/to/BRC Pipeline (e.g., ${HOME}/Scripts/BRC_Pipeline)"      #TO BE MODIFIED BY USER
 

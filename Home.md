@@ -341,6 +341,8 @@ The usage of `fmri_group_analysis.sh` is as follows:
                                               This atlas is in the standard MNI152 space and contains 268 ROIs.
                                           MELODIC: Multivariate Exploratory Linear Optimized Decomposition into Independent Components
                                               By choosing this option you have to specify --approach, --dim options.
+                                          NONE: a user defined atlas which can be used as an input using --inatlas option.
+                                              Also, the label maps should be specified using --labels option.
         --fmrires <value>             Data resolution of fMRI data and ATLAS in mm
         --tr <value>                  Repetition time in sec
         
@@ -368,6 +370,7 @@ The usage of `fmri_group_analysis.sh` is as follows:
                                           concat: temporally-concatenated group-ICA using MIGP (default)
                                           tica: tensor-ICA
         --dim <value>                 Dimensionality reduction into #num dimensions (default: automatic estimation)
+        --inatlas <path>              User defined atlas which can be used for parcellation
         --help                        help
 
 

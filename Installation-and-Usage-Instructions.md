@@ -11,6 +11,7 @@
   * [Diffusion preprocessing](#diffusion-preprocessing)
   * [Functional preprocessing](#functional-preprocessing)
   * [Functional connectivity and network analysis](#functional-network-analysis)
+    * [outputs](#functional-network-analysis-output)
 
 -----
 
@@ -372,6 +373,11 @@ The usage of `fmri_group_analysis.sh` is as follows:
         --dim <value>                 Dimensionality reduction into #num dimensions (default: automatic estimation)
         --inatlas <path>              User defined atlas which can be used for parcellation
         --help                        help
+
+<a id="functional-network-analysis-output">
+### **outputs**
+</a>
+
 
 
 

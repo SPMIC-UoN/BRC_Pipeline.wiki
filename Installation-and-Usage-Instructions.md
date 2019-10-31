@@ -386,7 +386,7 @@ The usage of `fmri_group_analysis.sh` is as follows:
 <a id="structure-of-the-output-folders"></a>
 ## Structure of the output folders
 
-The structure of the pipeline is designed in such a way that in the study folder, the analyzed data of each subject is saved in a folder that its name is the subject ID of that subject. Then the raw data of each modality will be saved in the `raw` folder and all the analyzed files will be saved in the `analysis` folder. The general structure of the output files is demonstrated ![here](https://github.com/SPMIC-UoN/BRC_Pipeline/blob/master/global/pics/output_structures.png).
+The structure of the pipeline is designed in such a way that in the study folder, the analyzed data of each subject is saved in a folder that its name is the subject ID of that subject. Then the raw data of each modality will be saved in the `raw` folder and all the analyzed files will be saved in the `analysis` folder. The general structure of the output files is demonstrated here: ![output_structures](https://.../master/global/pics/output_structures.png).
 
 
 

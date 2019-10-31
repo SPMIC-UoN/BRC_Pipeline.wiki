@@ -11,7 +11,7 @@
   * [Diffusion preprocessing](#diffusion-preprocessing)
   * [Functional preprocessing](#functional-preprocessing)
   * [Functional connectivity and network analysis](#functional-network-analysis)
-
+* [Structure of the output folders](#structure-of-the-output-folders)
 -----
 
 <a id="release-notes"></a>
@@ -380,6 +380,13 @@ The usage of `fmri_group_analysis.sh` is as follows:
   * The results of a simple one-group t-test across subjects as Z values
 * netmats_{correlation method}.txt:
   * Is a network matrix for each subject (the vectorized version of a matrix) based on the specified association method. These values are Z values
+
+-----
+
+<a id="structure-of-the-output-folders"></a>
+## Structure of the output folders
+
+The structure of the pipeline is designed in such a way that in the study folder, the analyzed data of each subject is saved in a folder that its name is the subject ID of that subject. Then the raw data of each modality will be saved in the `raw` folder and all the analyzed files will be saved in the `analysis` folder. The general structure of the output files is demonstrated here.
 
 
 

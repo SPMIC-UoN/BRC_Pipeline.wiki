@@ -1,6 +1,6 @@
 Welcome to the [University of Nottingham](https://www.nottingham.ac.uk) [BRC Pipeline](https://github.com/SPMIC-UoN/BRC_Pipeline) wiki!
 
-This is the place for documentation of the HCP Pipelines.
+This is the place for documentation of the BRC Pipelines.
 
 The BRC Pipelines product is a set of tools (primarily, but not exclusively, shell scripts) for processing MRI images.
 

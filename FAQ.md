@@ -24,6 +24,8 @@
 
 As an example, the structural preprocessing pipeline can be run using a command like this:
 
+./struc_preproc.sh --path /path/to/the/analysis/folder --subject Sub_001 --input /path/to/the/input/T1.nii.gz --t2 /path/to/the/input/T2.nii.gz --subseg
+
 ## 3. What should I do if I get this error "Error"?
 
 

@@ -30,3 +30,7 @@ As an example, the structural preprocessing pipeline can be run using a command 
 ## 4. How should I know BRC Pipeline finished without error?
 
 The BRC Pipelines reflect a
+
+## 5. I have a question not listed here about the BRC Pipelines, where do I ask it?
+
+If you don't find the answer from searching, then send a message to the list at [mail@company.ac.uk](mailto:users@company.ac.uk).

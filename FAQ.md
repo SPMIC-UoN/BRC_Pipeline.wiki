@@ -1,12 +1,32 @@
 # BRC Pipeline Frequently Asked Questions
 
-## 1. Examples of the command that you can use for running the pipelines:
+## 1. What MRI data do I need to use the BRC Pipelines?
+
+* For structural analysis, one needs a high-resolution 3D (<=1mm) T1w image
+  and either a high-resolution 3D (<=1mm) T2w image or a high-resolution 3D
+  (<=1mm) FLAIR image. Higher than 1mm resolution is recommended if possible.
+
+* For functional analysis, one needs an fMRI time-series (if the scans are
+  multi-band), it is highly recommended to save the single-band reference scan
+  or a spin echo field map (two phase encoding direction reversed spin echo
+  volumes with the same geometrical and echo spacing parameters as the fMRI
+  time-series). High spatial (<=2.5mm) and temporal (TR<=1s) resolution fMRI
+  data is recommended.
+
+* For diffusion analysis, one needs phase encoding direction reversed diffusion
+  data. High spatial (<=1.5mm) and angular (>=120 directions) resolution diffusion
+  data is recommended with multiple shells that include a higher b-value (>=1500).
+
+* Functional and diffusion preprocessing also require the scans needed for
+  structural preprocessing.
+
+## 2. Examples of the command that you can use for running the pipelines:
 
 As an example, the structural preprocessing pipeline can be run using a command like this:
 
-## 2. What should I do if I get this error "Error"?
+## 3. What should I do if I get this error "Error"?
 
 
-## 3. How should I know BRC Pipeline finished without error?
+## 4. How should I know BRC Pipeline finished without error?
 
 The BRC Pipelines reflect a

@@ -6,12 +6,12 @@
 * [Release notes](#release-notes)
 * [Prerequisities](#prerequisities)
 * [Installation](#installation)
+* [Structure of the output folders](#structure-of-the-output-folders)
 * [Running the BRC Pipelines for different modalities](#running-the-brc-pipelines-for-different-modalities)
   * [Structural preprocessing](#structural-preprocessing)
   * [Diffusion preprocessing](#diffusion-preprocessing)
   * [Functional preprocessing](#functional-preprocessing)
   * [Functional connectivity and network analysis](#functional-network-analysis)
-* [Structure of the output folders](#structure-of-the-output-folders)
 -----
 
 <a id="release-notes"></a>
@@ -110,6 +110,13 @@ The BRC Pipelines have the following software requirements:
         $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh
 
    changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed BRC Pipeline.
+
+-----
+
+<a id="structure-of-the-output-folders"></a>
+## Structure of the output folders
+
+The structure of the pipeline is designed in such a way that in the study folder, the analyzed data of each subject is saved in a folder that its name is the subject ID of that subject. Then the raw data of each modality will be saved in the `raw` folder and all the analyzed files will be saved in the `analysis` folder. The general structure of the output files is demonstrated here: ![output_structures](https://github.com/SPMIC-UoN/BRC_Pipeline/blob/master/global/pics/output_structures.png).
 
 -----
 
@@ -388,10 +395,6 @@ The usage of `fmri_group_analysis.sh` is as follows:
 
 -----
 
-<a id="structure-of-the-output-folders"></a>
-## Structure of the output folders
-
-The structure of the pipeline is designed in such a way that in the study folder, the analyzed data of each subject is saved in a folder that its name is the subject ID of that subject. Then the raw data of each modality will be saved in the `raw` folder and all the analyzed files will be saved in the `analysis` folder. The general structure of the output files is demonstrated here: ![output_structures](https://github.com/SPMIC-UoN/BRC_Pipeline/blob/master/global/pics/output_structures.png).
 
 
 

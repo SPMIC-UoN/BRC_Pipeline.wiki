@@ -24,7 +24,19 @@
 
 As an example, the structural preprocessing pipeline can be run using a command like this:
 
-./struc_preproc.sh --path /path/to/the/analysis/folder --subject Sub_001 --input /path/to/the/input/T1.nii.gz --t2 /path/to/the/input/T2.nii.gz --subseg
+        $ ./struc_preproc.sh --path /path/to/the/analysis/folder --subject Sub_001 --input /path/to/the/input/T1.nii.gz --t2 /path/to/the/input/T2.nii.gz --subseg
+
+The diffusion preprocessing pipeline can be run using a command like this:
+
+        $ ./dMRI_preproc.sh --path /path/to/the/analysis/folder --subject Sub_001 --input /path/to/the/input/dMRI_1.nii.gz --input_2 /path/to/the/input/dMRI_2.nii.gz --pe_dir 1 --echospacing 0.00078 --slice2vol --slspec /path/to/the/input/file/diffusion.json --reg
+
+The functional preprocessing pipeline can be run using a command like this:
+
+        $ ./fMRI_preproc.sh --path /path/to/the/analysis/folder --subject Sub_001 --input /path/to/the/input/fmri.nii.gz --echospacing 0.00058 --unwarpdir y- --dcmethod TOPUP --fmrires 3 --mctype EDDY --slice2vol --slspec /path/to/the/input/file/functional.json --stcmethod 6 --fwhm 3 --intensitynorm --SEPhaseNeg /path/to/the/input/sephaseneg.nii.gz --SEPhasePos /path/to/the/input/sephasepos.nii.gz --biascorrection SEBASED --tempfilter 100
+
+The functional group analysis pipeline can be run using a command like this:
+
+        $ ./fmri_group_analysis.sh --in /path/to/the/list/folder/input_list.txt --indir /path/to/the/analysis/folder --outdir /path/to/the/output/folder --parcellation SHEN --fmrires 3 --tr 2 --labels /path/to/the/labels/folder/input_labels.txt --corrtype RCORR --varnorm 1
 
 ## 3. What should I do if I get this error "Error"?
 

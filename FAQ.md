@@ -15,7 +15,10 @@
 
 * For diffusion analysis, one needs phase encoding direction reversed diffusion
   data. High spatial (<=1.5mm) and angular (>=120 directions) resolution diffusion
-  data is recommended with multiple shells that include a higher b-value (>=1500).
+  data is recommended with multiple shells that include a higher b-value (>=1500). 
+  NOTE that PosData defines the reference space in 'topup' and 'eddy' AND it is assumed 
+  that each scan series begins with a b=0 acquisition so that the reference space in 
+  both 'topup' and 'eddy' will be defined by the same (initial b=0) volume.
 
 * Functional and diffusion preprocessing also require the scans needed for
   structural preprocessing.
@@ -41,6 +44,13 @@ For the fundtional group analysis pipeline, pipeline can be run using a command 
 Note that when you are running the pipeline on the cluster, you don't need to put the `./` on the above examples.
 ## 3. What should I do if I get this error "Error"?
 
+* Diffusion Pipeline:
+
+        TopupFileIO:: msg=TopupDatafileReader::ReadOutTime: Invalid index
+
+  NOTE that PosData defines the reference space in 'topup' and 'eddy' AND it is assumed 
+  that each scan series begins with a b=0 acquisition so that the reference space in 
+  both 'topup' and 'eddy' will be defined by the same (initial b=0) volume.
 
 ## 4. How should I know BRC Pipeline finished without error?
 

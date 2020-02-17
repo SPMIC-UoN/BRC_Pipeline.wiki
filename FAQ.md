@@ -52,10 +52,18 @@ Note that when you are running the pipeline on the cluster, you don't need to pu
   that each scan series begins with a b=0 acquisition so that the reference space in 
   both 'topup' and 'eddy' will be defined by the same (initial b=0) volume.
 
-## 4. How should I know BRC Pipeline finished without error?
+## 4. How do I cite the pipeline?
+Each version of the pipeline has its own DOI. The above shiny badge shows the DOI of the last version. However, by clicking on this badge, you can find different DOIs of different versions. You can cite all versions by using the DOI 10.5281/zenodo.3624973. This DOI represents all versions, and will always resolve to the latest one.
+
+* Cite as:
+
+        Ali-Reza Mohammadi-Nejad, Stefan Pszczolkowski, Dorothee Auer, Stamatios Sotiropoulos. Multi-modal 
+        neuroimaging pipelines for data preprocessing. Zenodo. http://doi.org/10.5281/zenodo.3624973
+
+## 5. How should I know BRC Pipeline finished without error?
 
 The BRC Pipelines reflect a
 
-## 5. I have a question not listed here about the BRC Pipelines, where do I ask it?
+## 6. I have a question not listed here about the BRC Pipelines, where do I ask it?
 
 If you don't find the answer from searching, then send a message to the list at [mail@company.ac.uk](mailto:users@company.ac.uk).

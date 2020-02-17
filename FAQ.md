@@ -53,7 +53,7 @@ Note that when you are running the pipeline on the cluster, you don't need to pu
   both 'topup' and 'eddy' will be defined by the same (initial b=0) volume.
 
 ## 4. How do I cite the pipeline?
-Each version of the pipeline has its own DOI. The above shiny badge shows the DOI of the last version. However, by clicking on this badge, you can find different DOIs of different versions. You can cite all versions by using the DOI 10.5281/zenodo.3624973. This DOI represents all versions, and will always resolve to the latest one.
+Each version of the pipeline has its own DOI. The shiny badge in [README.md](https://github.com/SPMIC-UoN/BRC_Pipeline/blob/master/README.md) shows the DOI of the last version. However, by clicking on this badge, you can find different DOIs of different versions. You can cite all versions by using the DOI 10.5281/zenodo.3624973. This DOI represents all versions, and will always resolve to the latest one.
 
 * Cite as:
 

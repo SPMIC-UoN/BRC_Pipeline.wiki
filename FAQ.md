@@ -44,6 +44,15 @@ For the fundtional group analysis pipeline, pipeline can be run using a command 
 Note that when you are running the pipeline on the cluster, you don't need to put the `./` on the above examples.
 ## 3. What should I do if I get this error "Error"?
 
+* All the pipelines:
+
+        <PATH TO PIPELINE>/BRC_Pipeline/Show_version.sh: Permission denied
+
+  This error means that you didn't follow the installation procedure, correctly. In order to make the scripts 
+  executable, the following command must be called in the `~/BRC_Pipeline` directory:  
+
+        $ find . -name "*.sh" -exec chmod 755 {} \;
+
 * Diffusion Pipeline:
 
         TopupFileIO:: msg=TopupDatafileReader::ReadOutTime: Invalid index

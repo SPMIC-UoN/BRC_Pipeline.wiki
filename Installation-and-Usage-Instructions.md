@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.3.6 Release Notes, Installation, and Usage
+# v1.3.7 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -212,6 +212,9 @@ The usage of dMRI_preproc.sh is as follows:
                                            0 for including (uncombined) single volumes as well
         --p_im <value>                ParallelImaging_Factor, In-plane parallel imaging factor
                                            1 for No_Parallel_Imaging
+        --movebysusceptibility        By setting this option, eddy attempts to estimate how the susceptibility-induced field changes when the subject moves in the scanner
+                                           This option activates '--estimate_move_by_susceptibility' in EDDY
+                                           This option is available for FSL 6 onwards
         --help                        help
 
 

@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.4.0 Release Notes, Installation, and Usage
+# v1.4.1 Release Notes, Installation, and Usage
 
 ## Table of Contents
 

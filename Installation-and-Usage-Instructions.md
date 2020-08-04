@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.4.3 Release Notes, Installation, and Usage
+# v1.4.4 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -412,6 +412,8 @@ The usage of `fmri_group_analysis.sh` is as follows:
                                           tica: tensor-ICA
         --dim <value>                 Dimensionality reduction into #num dimensions (default: automatic estimation)
         --inatlas <path>              User defined atlas which can be used for parcellation
+        --gmroi                       Add the MNI152 GM mask to the list of ROIs for calculating the functional connections
+        --nofr2z                      Do not apply Fisher's r-to-Z transformation for the calculation of FC. Default: convert from r to z
         --help                        help
 
 #### Outputs

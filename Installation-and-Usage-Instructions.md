@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.4.4 Release Notes, Installation, and Usage
+# v1.4.5 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -115,6 +115,10 @@ The BRC Pipelines have the following software requirements:
         $ source ${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh
 
    changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed BRC Pipeline.
+
+8. To make it easier for people who work with the pipeline in the University of Nottingham, we have saved SetUpBRCPipeline.sh files that are ready to be used in our internal clusters such as Chilli, Pepper, and HPC (Augusta). These files are saved in the following directory:
+
+        /BRC_Pipeline/global/examples/
 
 -----
 

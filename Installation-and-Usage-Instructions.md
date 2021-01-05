@@ -27,11 +27,11 @@ The BRC Pipelines have the following software requirements:
 
 1. A 64-bit Linux Operating System
 
-2. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
+2. The FSL version 6.0.3 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
 
 3. FreeSurfer version 6.0.0 (https://surfer.nmr.mgh.harvard.edu/)
 
-4. Matlab (we used 2017a but it should all work with previous versions)
+4. Matlab (we used 2018a but it should all work with previous versions)
  - For MATLAB, you will need the official MATLAB toolboxes:
    * Statistics
    * Bioinformatics
@@ -42,6 +42,8 @@ The BRC Pipelines have the following software requirements:
 6. Cuda
 
 7. DVARS (https://github.com/asoroosh/DVARS)
+
+8. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced. Some parts of the fMRI preprocessing pipeline need this version of the FSL as well as the FSL 6.0.3.
 
 -----
 
@@ -63,7 +65,8 @@ The BRC Pipelines have the following software requirements:
 
         $ cd ~/BRC_Pipeline
         $ ls -F
-        BRC_diffusion_pipeline/   BRC_structural_pipeline/   BRC_functional_pipeline/   README.md   SetUpBRCPipeline.sh
+        BRC_diffusion_pipeline/   BRC_func_group_analysis/   BRC_structural_pipeline/   BRC_functional_pipeline/   BRC_perfusion_pipeline/ 
+  global/   README.md   SetUpBRCPipeline.sh   Show_version.sh   product.txt   version.txt      
 
 5. In order to make the scripts executable, the following command must be called in the `~/BRC_Pipeline` directory:
 

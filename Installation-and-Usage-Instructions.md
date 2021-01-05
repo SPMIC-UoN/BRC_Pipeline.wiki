@@ -65,8 +65,8 @@ The BRC Pipelines have the following software requirements:
 
         $ cd ~/BRC_Pipeline
         $ ls -F
-        BRC_diffusion_pipeline/   BRC_func_group_analysis/   BRC_structural_pipeline/   BRC_functional_pipeline/   BRC_perfusion_pipeline/ 
-  global/   README.md   SetUpBRCPipeline.sh   Show_version.sh   product.txt   version.txt      
+        BRC_diffusion_pipeline/   BRC_func_group_analysis/   BRC_structural_pipeline/   BRC_functional_pipeline/   BRC_perfusion_pipeline/   global/   README.md   SetUpBRCPipeline.sh   Show_version.sh   product.txt   version.txt
+      
 
 5. In order to make the scripts executable, the following command must be called in the `~/BRC_Pipeline` directory:
 
@@ -83,7 +83,7 @@ The BRC Pipelines have the following software requirements:
    * sourced the FreeSurfer setup script
 
    If you want to run the BRC Pipeline via a high-performance cluster (HPC), then you need to set `CLUSTER_MODE` 
-   variable in the `SetUpBRCPipeline.sh` script. Then, most of the software like FSL and FreeSurfer will be 
+   variable in the `SetUpBRCPipeline.sh` script. Then, most of the softwares like FSL and FreeSurfer will be 
    configured, automatically.
    Also, in the `SetUpBRCPipeline.sh` script you need to set up specific environment variables for the BRC 
    Pipeline. You may need to update the setting of the `SetUpBRCPipeline.sh` variables to reflect where you have 
@@ -101,6 +101,7 @@ The BRC Pipelines have the following software requirements:
         $ export FSLDIR="/Path/to/fsl (e.g., /usr/local/fsl)"                             #TO BE MODIFIED BY USER
         $ export FREESURFER_HOME="/Path/to/freesurfer (e.g., /usr/local/freesurfer)"      #TO BE MODIFIED BY USER
         $ export MATLABpath="/Path/to/Matlab (e.g., /usr/local/matlab/R2017a/bin)"        #TO BE MODIFIED BY USER
+        $ export FSLDIR_5_0_11="/Path/to/fsl 5.0.11 (e.g., /usr/local/fsl-5.0.11)"        #TO BE MODIFIED BY USER
         $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:"/Path/to/Cuda (e.g., /usr/local/cuda/lib64)"  #TO BE MODIFIED BY USER
 
    In addition, you need to specify the path of the following items:

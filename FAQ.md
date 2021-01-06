@@ -71,7 +71,18 @@ Each version of the pipeline has its own DOI. The shiny badge in [README.md](htt
 
 ## 5. How should I know BRC Pipeline finished without error?
 
-The BRC Pipelines reflect a
+After finishing the pre-processing without any error, you should be able to see the following message in the log file:
+
+        ==========================================================================
+                                     ===============                              
+        ==========================================================================
+                                 PRODUCT: BRC Pipeline
+                                   VERSION: Ver1.4.5
+                                   Subject: Sub_001
+                             Type of Analysis: Diffusion
+                         End Time: Wed  6 Jan 12:40:51 GMT 2021
+                               Run Time (H:M:S): 00:51:03
+        ==========================================================================
 
 ## 6. I have a question not listed here about the BRC Pipelines, where do I ask it?
 

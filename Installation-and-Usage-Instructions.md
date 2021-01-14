@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.4.6 Release Notes, Installation, and Usage
+# v1.4.7 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -172,6 +172,9 @@ The usage of struc_preproc.sh is as follows:
         --noseg                      Turn off the step that does tissue-type segmentation (FAST)
         --nocrop                     Turn off the step that does automated cropping
         --nodefacing                 Turn off the step that does automated brain defacing
+        --regtype <method>           The registration method for the registration of structural data to the standard space
+                                        1: Linear,
+                                        2: Linear + Non-linear (default value). Here, the linear transformation is used as an initialization step for the Non-linear registration
         --help                       help
 
 

@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.4.8 Release Notes, Installation, and Usage
+# v1.4.9 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -213,8 +213,8 @@ The usage of dMRI_preproc.sh is as follows:
 
         --input_2 <path> .            dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
                                       Set to NONE if not available (default)
-        --qc                          turn on steps that do quality control of dMRI data
-        --reg                         turn on steps that do registration to standard (FLIRT and FNIRT)
+        --qc                          Turn on steps that do quality control of dMRI data
+        --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
         --slice2vol                   If one wants to do slice-to-volome motion correction
         --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
@@ -227,6 +227,7 @@ The usage of dMRI_preproc.sh is as follows:
         --movebysusceptibility        By setting this option, eddy attempts to estimate how the susceptibility-induced field changes when the subject moves in the scanner
                                            This option activates '--estimate_move_by_susceptibility' in EDDY
                                            This option is available for FSL 6 onwards
+        --hires                       This option will increase the time limits and the required memory for processing the pipeline
         --help                        help
 
 <a id="perfusion-preprocessing"></a>

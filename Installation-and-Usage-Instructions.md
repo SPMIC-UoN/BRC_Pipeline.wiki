@@ -43,7 +43,11 @@ The BRC Pipelines have the following software requirements:
 
 7. DVARS (https://github.com/asoroosh/DVARS)
 
-8. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced. Some parts of the fMRI preprocessing pipeline need this version of the FSL as well as the FSL 6.0.3.
+8. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced. Some parts of the fMRI preprocessing pipeline need FSL version 5.0.11. The pipeline has been tested using FSL 6.0.3.
+
+9. ANTs (https://github.com/ANTsX/ANTs)
+
+10. Convert3D Medical Image Processing Tool (https://sourceforge.net/projects/c3d/) 
 
 -----
 
@@ -65,7 +69,7 @@ The BRC Pipelines have the following software requirements:
 
         $ cd ~/BRC_Pipeline
         $ ls -F
-        BRC_diffusion_pipeline/   BRC_func_group_analysis/   BRC_structural_pipeline/   BRC_functional_pipeline/   BRC_perfusion_pipeline/   global/   README.md   SetUpBRCPipeline.sh   Show_version.sh   product.txt   version.txt
+        BRC_IDP_extraction/   BRC_diffusion_pipeline/   BRC_func_group_analysis/   BRC_structural_pipeline/   BRC_functional_pipeline/   BRC_perfusion_pipeline/   global/   README.md   SetUpBRCPipeline.sh   Show_version.sh   product.txt   version.txt
       
 
 5. In order to make the scripts executable, the following command must be called in the `~/BRC_Pipeline` directory:
@@ -108,6 +112,8 @@ The BRC Pipelines have the following software requirements:
 
         $ export SPMpath="/Path/to/SPM (e.g., /usr/local/spm12)"                          #TO BE MODIFIED BY USER
         $ export DVARSpath="/Path/to/DVARS (e.g., /usr/local/DVARS)"                      #TO BE MODIFIED BY USER
+        $ export ANTSPATH="/Path/to/ANTs (e.g., "/usr/local/ANTs/ants-2.1.0-redhat/"      #TO BE MODIFIED BY USER
+        $ export C3DPATH="/Path/to/C3D (e.g., "/usr/local/c3d/bin"                        #TO BE MODIFIED BY USER
         $ export BRCDIR="/Path/to/BRC Pipeline (e.g., ${HOME}/Scripts/BRC_Pipeline)"      #TO BE MODIFIED BY USER
 
 7. To set all of the environment variables used in the BRC Pipeline appropriately, you need to carry out some configuration by hand. How you do this will depend on what shell you are using. In BASH shell, User shell setup is stored in a file called `.bash_profile` in your home folder (e.g., `~/.bash_profile`), you need to edit (or create) this file to add the following line:

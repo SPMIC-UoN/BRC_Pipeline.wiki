@@ -180,7 +180,11 @@ The usage of struc_preproc.sh is as follows:
         --nodefacing                 Turn off the step that does automated brain defacing
         --regtype <method>           The registration method for the registration of structural data to the standard space
                                         1: Linear,
-                                        2: Linear + Non-linear (default value). Here, the linear transformation is used as an initialization step for the Non-linear registration
+                                        2: Linear + Non-linear (FNIRT in FSL) (default value). Here, the linear transformation is used as an initialization step for the Non-linear registration
+                                        3: Linear + Non-linear (ANTs).
+        --t2lesion <path>            Full path of the input labeled lesion mask in T2 native space
+        --fbet <value>               Fractional intensity threshold in FSL BET (0 <-> 1); default=0.5. FSL BET is used as an initialisation step for the final brain extraction algorithm.
+                                     If the default value didn't work (it works in most of the cases), you have this option to give it as an input into the pipeline.
         --help                       help
 
 

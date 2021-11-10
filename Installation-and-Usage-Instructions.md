@@ -55,6 +55,12 @@ The BRC Pipelines have the following software requirements:
 <a id="installation"></a>
 ## Installation
 
+NOTE: We already have installed the latest version of the pipeline on the University of Nottingham's High-Performance Cluster.
+If you have access to that cluster, you can skip the following installation steps. You just need to load the module of the BRC Pipeline using the following command:
+
+        module load brc-pipelines-img
+
+The installation procedure is as follows:
 1. Install the listed [prerequisites](#prerequisities) first.
 
 2. Create a directory in which you want the BRC Pipeline to be installed and then go to that folder, e.g.
@@ -126,11 +132,6 @@ The BRC Pipelines have the following software requirements:
 8. To make it easier for people who work with the pipeline in the University of Nottingham, we have saved SetUpBRCPipeline.sh files that are ready to be used in our internal clusters such as Chilli, Pepper, and HPC (Augusta). These files are saved in the following directory:
 
         /BRC_Pipeline/global/examples/
-
-NOTE: We already have installed the latest version of the pipeline on the University of Nottingham's High-Performance Cluster.
-If you have access to that cluster, you just need to load the module of the BRC Pipeline using the following command:
-
-        module load brc-pipelines-img
 
 -----
 

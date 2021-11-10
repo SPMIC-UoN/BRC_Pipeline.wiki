@@ -127,6 +127,11 @@ The BRC Pipelines have the following software requirements:
 
         /BRC_Pipeline/global/examples/
 
+NOTE: We already have installed the latest version of the pipeline on the University of Nottingham's High-Performance Cluster.
+If you have access to that cluster, you just need to load the module of the BRC Pipeline using the following command:
+
+        module load brc-pipelines-img
+
 -----
 
 <a id="structure-of-the-output-folders"></a>

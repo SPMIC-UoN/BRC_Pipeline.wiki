@@ -180,7 +180,6 @@ The usage of struc_preproc.sh is as follows:
         --freesurfer                 Turn on Freesurfer processing pipeline
         --subseg                     Turn on subcortical segmentation by FIRST
         --qc                         Turn on quality control of T1 data
-        --strongbias                 Turn on for images with very strong bias fields
         --noreg                      Turn off steps that do registration to standard (FLIRT and FNIRT)
         --noseg                      Turn off the step that does tissue-type segmentation (FAST)
         --nocrop                     Turn off the step that does automated cropping
@@ -217,9 +216,9 @@ The usage of dMRI_preproc.sh is as follows:
 
 * Compulsory arguments (You MUST set all of):
 
-        --input <path> .              dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
+        --input <path>	              dataLR(AP)1@dataLR(AP)2@...dataLR(AP)N, filenames of input images (For input filenames,
                                       if for a LR/RL (AP/PA) pair one of the two files are missing set the entry to EMPTY)
-        --path <path>                 output durectory. Please provide absolute path
+        --path <path>                 output directory. Please provide absolute path
         --subject <subject name>      output directory is a subject name folder in output path directory
         --echospacing <value>         EchoSpacing should be in Sec
         --pe_dir <value>              Phase Encoding Direction
@@ -228,7 +227,7 @@ The usage of dMRI_preproc.sh is as follows:
 
 * Optional arguments (You may optionally specify one or more of):
 
-        --input_2 <path> .            dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
+        --input_2 <path>              dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
                                       Set to NONE if not available (default)
         --qc                          Turn on steps that do quality control of dMRI data
         --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
@@ -236,15 +235,15 @@ The usage of dMRI_preproc.sh is as follows:
         --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
         --cm_flag <value>             CombineMatchedFlag
-                                           2 for including in the output of all volumes uncombined,
+                                           2 for including in the output all volumes uncombined (default),
                                            1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
                                            0 for including (uncombined) single volumes as well
         --p_im <value>                ParallelImaging_Factor, In-plane parallel imaging factor
-                                           1 for No_Parallel_Imaging
+                                           1 for No_Parallel_Imagin
         --movebysusceptibility        By setting this option, eddy attempts to estimate how the susceptibility-induced field changes when the subject moves in the scanner
                                            This option activates '--estimate_move_by_susceptibility' in EDDY
                                            This option is available for FSL 6 onwards
-        --hires                       This option will increase the time limits and the required memory for processing the pipeline
+        --hires                       This option will increase the time limits and the required memory for the processing of high-resolution data
         --help                        help
 
 <a id="perfusion-preprocessing"></a>

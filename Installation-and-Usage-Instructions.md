@@ -129,7 +129,7 @@ The installation procedure is as follows:
 
    changing `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to the directory path you installed BRC Pipeline.
 
-8. To make it easier for people who work with the pipeline in the University of Nottingham, we have saved SetUpBRCPipeline.sh files that are ready to be used in our internal clusters such as Chilli, Pepper, and HPC (Augusta). These files are saved in the following directory:
+8. To make it easier for people who work with the pipeline at the University of Nottingham, we have saved SetUpBRCPipeline.sh files that are ready to be used in our internal clusters such as Chilli, Pepper, and HPC (Augusta). These files are saved in the following directory:
 
         /BRC_Pipeline/global/examples/
 

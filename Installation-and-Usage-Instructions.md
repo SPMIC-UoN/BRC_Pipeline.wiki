@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.5.5 Release Notes, Installation, and Usage
+# v1.5.6 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -365,6 +365,8 @@ The usage of dMRI_preproc.sh is as follows:
         --echospacing_fMRI <value>      Echo Spacing of fMRI image (in sec)
         --name <folder name>            Output folder name of the functional analysis pipeline. Default: rfMRI
         --noqc                          Turn off quality control of fMRI data
+        --clean                         Delete all intermediate files
+        --delvolumes <value>            Delete a number of volumes from the start of the fMRI 4D data
         --printcom                      use 'echo' for just printing everything and not running the commands (default is to run)
         --help                          help
 

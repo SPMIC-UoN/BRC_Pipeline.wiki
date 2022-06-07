@@ -129,6 +129,8 @@ The installation procedure is as follows:
 
    Please change `${HOME}/Scripts/BRC_Pipeline/SetUpBRCPipeline.sh` to a directory path you have installed the BRC Pipeline.
 
+   NOTE: Already, the pipeline has been installed in the internal clusters of the University of Nottingham. Therefore, the internal users just need to add `/usr/local/BRC_Pipeline-<VERSION NUMBER>/SetUpBRCPipeline.sh` to their `.bash_profile`.
+
 8. To make it easier for people who work with the pipeline at the University of Nottingham, we have saved SetUpBRCPipeline.sh files that are ready to be used in our internal clusters such as Chilli, Pepper, and HPC (Augusta). These files are saved in the following directory:
 
         /BRC_Pipeline/global/examples/

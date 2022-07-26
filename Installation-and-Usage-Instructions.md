@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.5.6 Release Notes, Installation, and Usage
+# v1.5.7 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -161,7 +161,8 @@ The Structural preprocessing is the first step for the processing of data for ea
 * Subcortical segmentation
 * Registration (linear/non-linear) to standard space
 * Multimodal tissue segmentation
-* Freesurfer analysis
+* FreeSurfer analysis
+* FastSurfer analysis
 * Quality control
 
 The schematic of the structural pipeline is described in the following image: ![structural_pipeline](https://github.com/SPMIC-UoN/BRC_Pipeline/blob/master/global/pics/structural_pipeline.png)
@@ -182,6 +183,7 @@ The usage of struc_preproc.sh is as follows:
 
         --t2 <path>                  Full path of the input T2W image (for processing of T2 data)
         --freesurfer                 Turn on Freesurfer processing pipeline
+        --fastsurfer                 Turn on Fastsurfer processing pipeline
         --subseg                     Turn on subcortical segmentation by FIRST
         --qc                         Turn on quality control of T1 data
         --noreg                      Turn off steps that do registration to standard (FLIRT and FNIRT)
@@ -235,6 +237,8 @@ The usage of dMRI_preproc.sh is as follows:
                                       Set to NONE if not available (default)
         --qc                          Turn on steps that do quality control of dMRI data
         --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
+        --tbss                        Turn on steps that run TBSS analysis.
+        --noddi                       Turn on steps that run NODDI analysis.
         --slice2vol                   If one wants to do slice-to-volome motion correction
         --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction

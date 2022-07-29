@@ -28,7 +28,7 @@ The BRC Pipelines have the following software requirements:
 
 1. A 64-bit Linux Operating System
 
-2. The FSL version 6.0.3 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
+2. The FSL version 6.0.5 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
 
 3. FreeSurfer version 6.0.0 (https://surfer.nmr.mgh.harvard.edu/)
 
@@ -40,11 +40,11 @@ The BRC Pipelines have the following software requirements:
 
 5. SPM version 12 (https://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
 
-6. Cuda
+6. Cuda version 8.0
 
 7. DVARS (https://github.com/asoroosh/DVARS)
 
-8. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced. Some parts of the fMRI preprocessing pipeline need FSL version 5.0.11. The pipeline has been tested using FSL 6.0.3.
+8. The FSL version 5.0.11 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced. Some parts of the fMRI preprocessing pipeline need FSL version 5.0.11. The pipeline has been tested using FSL 6.0.5.
 
 9. ANTs (https://github.com/ANTsX/ANTs)
 

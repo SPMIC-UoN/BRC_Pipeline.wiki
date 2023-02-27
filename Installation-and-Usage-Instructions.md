@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.6.1 Release Notes, Installation, and Usage
+# v1.6.2 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -238,7 +238,7 @@ The usage of dMRI_preproc.sh is as follows:
         --qc                          Turn on steps that do quality control of dMRI data
         --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
         --tbss                        Turn on steps that run TBSS analysis.
-        --noddi                       Turn on steps that run NODDI analysis.
+        --noddi                       Turn on steps that run NODDI analysis. NOTE: The pipeline always generates the DTI model maps.
         --slice2vol                   If one wants to do slice-to-volome motion correction
         --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
@@ -252,6 +252,7 @@ The usage of dMRI_preproc.sh is as follows:
                                            This option activates '--estimate_move_by_susceptibility' in EDDY
                                            This option is available for FSL 6 onwards
         --hires                       This option will increase the time limits and the required memory for the processing of high-resolution data
+        --dtimaxshell <value>         Select the maximum shell value to calculate the DTI model. Default: 1500
         --help                        help
 
 <a id="perfusion-preprocessing"></a>

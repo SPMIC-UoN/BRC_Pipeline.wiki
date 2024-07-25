@@ -1,5 +1,5 @@
 # BRC Pipeline
-# v1.6.3 Release Notes, Installation, and Usage
+# v1.6.9 Release Notes, Installation, and Usage
 
 ## Table of Contents
 
@@ -28,9 +28,9 @@ The BRC Pipelines have the following software requirements:
 
 1. A 64-bit Linux Operating System
 
-2. The FSL version 6.0.5 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
+2. The FSL version 6.0.6 (www.fmrib.ox.ac.uk/fsl) installed and configuration file properly sourced.
 
-3. FreeSurfer version 6.0.0 (https://surfer.nmr.mgh.harvard.edu/)
+3. FreeSurfer version 7.1.0 (https://surfer.nmr.mgh.harvard.edu/)
 
 4. Matlab (we used 2018a but it should all work with previous versions)
  - For MATLAB, you will need the official MATLAB toolboxes:
@@ -235,18 +235,9 @@ The usage of dMRI_preproc.sh is as follows:
 
         --input_2 <path>              dataRL(PA)1@dataRL(PA)2@...dataRL(PA)N, filenames of input images (reverse phase encoding direction),
                                       Set to NONE if not available (default)
-        --qc                          Turn on steps that do quality control of dMRI data
-        --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
-        --tbss                        Turn on steps that run TBSS analysis.
-        --noddi                       Turn on steps that run NODDI analysis. NOTE: requires multi-shell data.
-                                           NOTE: The pipeline always generates the DTI model maps.
-        --dki                         Turn on steps that generates microsctructural maps using diffusion kurtosis model.
-                                           NOTE: requires multi-shell data.
-        --wmti                        Turn on steps that generates microsctructural maps using white matter tract integrity model.
-                                           NOTE: requires multi-shell data.
-        --slice2vol                   If one wants to do slice-to-volome motion correction
         --slspec <path>               Specifies a .json file (created by your DICOM->niftii conversion software) that describes how the
                                       slices/multi-band-groups were acquired. This file is necessary when using the slice-to-vol movement correction
+        --slice2vol                   If one wants to do slice-to-volome motion correction
         --cm_flag <value>             CombineMatchedFlag
                                            2 for including in the output all volumes uncombined (default),
                                            1 for including in the output and combine only volumes where both LR/RL (or AP/PA) pairs have been acquired,
@@ -258,6 +249,18 @@ The usage of dMRI_preproc.sh is as follows:
                                            This option is available for FSL 6 onwards
         --hires                       This option will increase the time limits and the required memory for the processing of high-resolution data
         --dtimaxshell <value>         Select the maximum shell value to calculate the DTI model. Default: 1500
+        --skip_preproc                By adding this option, the pipeline skip eunning pre-processing steps.
+                                           NOTE: user can add --qc, --reg, --tbss, --noddi, --dki, --wmti, and --alps as the input(s) of the pipeline
+        --qc                          Turn on steps that do quality control of dMRI data
+        --reg                         Turn on steps that do registration to standard (FLIRT and FNIRT)
+        --tbss                        Turn on steps that run TBSS analysis.
+        --noddi                       Turn on steps that run NODDI analysis. NOTE: requires multi-shell data.
+                                           NOTE: The pipeline always generates the DTI model maps.
+        --dki                         Turn on steps that generates microsctructural maps using diffusion kurtosis model.
+                                           NOTE: requires multi-shell data.
+        --wmti                        Turn on steps that generates microsctructural maps using white matter tract integrity model.
+                                           NOTE: requires multi-shell data.
+        --alps                        Turn on steps that compute the diffusion along perivascular spaces (ALPS) metric.
         --mppca                       Perform denoising using Marcenko-Pastur PCA. Default: No denoising
         --use_topup <path>            If one wants to skip the TOPUP step of the pipeline and use the previously prepared folder. Please provide absolute path.
         --help                        help

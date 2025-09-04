@@ -322,7 +322,7 @@ The schematic of the functional preprocessing pipeline is described in the follo
 
 #### Usage
 
-The usage of dMRI_preproc.sh is as follows:
+The usage of fMRI_preproc.sh is as follows:
 
          fMRI_preproc.sh <arguments>
 
